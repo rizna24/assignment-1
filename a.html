@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .navbar {
+        background-color: #ffffff;
+        color: grey;
+        border: 2px solid #ffffff;
+        font-weight: 700;
+        font-size: 18px;
+        margin-top: 20px;
+        margin-right: 20px;
+      }
+      .name {
+        color: #347aeb;
+        font-family: sans-serif;
+        margin-left: 250px;
+        font-weight: 800;
+        margin-top: 5px;
+      }
+      .navbar:hover {
+        background-color: #d0e9f7;
+        border-radius: 5px;
+        color: #347aeb;
+        border-bottom: 3px solid #347aeb;
+      }
+      nav {
+        position: fixed;
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #ffffff;
+        padding: 25px;
+        height: 36px;
+      }
+      .cnt-navbar {
+        display: flex;
+        gap: 20px;
+      }
+      .cnt-nav {
+        margin-left: 300px;
+      }
+      .bg-cnt-home {
+        height: 100vh;
+        background-image: linear-gradient(to right, #8575fa, #7135c4);
+        text-align: center;
+        padding-bottom:2px ;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        text-align: center;
+        color: white;
+      }
+      .bg-cnt-home-h1{
+        font-size: 55px;
+      }
+      .bg-cnt-home-h2{
+        font-size: 32px;
+        margin-top: 2px;
+      }
+      .bg-cnt-home-para{
+        font-family: 'sans-serif';
+        font-size: 20px;
+        text-align: center;
+        padding-left: 400px;
+        padding-right: 400px;
+        padding-bottom: 5px;
+      }
+      .bg-cnt-home-btn{
+        padding: 15px;
+        background-color: #b5a6e0;
+        color: #ffffff;
+        border-radius: 55px;
+        font-weight: 700;
+        font-size: 19px;
+        border: 3px solid #4c398a;
+        
+      }
+      .cnt-profile{
+        background-color: #ffffff;
+        color: #7242b4;
+        width: 300px;
+        height: 500px;
+        border-radius: 15px;
+        border: 4px solid #7135c4;
+      }
+.bg-cnt-projects{
+  background-color: #d3caf0;
+  text-align: center;
+ 
+}
+.imgg{
+  padding: 25px;
+}
+.cnt-1{
+  background-image: linear-gradient(to right, #8575fa, #7135c4);
+  height: 50vh;
+}
+.butn{
+  color: #ffffff;
+  border-color: #b5a6e0;
+  padding: 11px;
+  margin: 5px;
+  text-align: center;
+}
+.cnt-1{
+  width: 300px;
+  height: 400px;
+  color: #ffffff;
+  padding-left: 25px;
+  margin-right: 15px;
+  padding-top: 150px;
+  background-color: #b5a6e0;
+}
+.displayy{
+  display: flex;
+  -ms-flex-align: center;
+  margin: 5px;
+}
+.pro-h1{
+  text-align: center;
+  margin-top: 5px;
+  padding-top: 5px;
+}
+    </style>
+  </head>
+  <body>
+    <nav>
+      <div class="cnt-navbar">
+        <h1 class="name">rizna</h1>
+        <div class="cnt-nav">
+            <a href="#section-home"><button class="navbar">home</button></a>
+            <a href="#section-about"><button class="navbar">about</button></a>
+            <a href="#section-projects"><button class="navbar">Projects</button></a>
+            <a href="#section-achievements"><button class="navbar">achievements</button></a>
+            <a href="#section-contact"><button class="navbar">contact</button></a>
+        </div>
+      </div>
+    </nav>
+
+<!-- <div class="bg-cnt-home">
+      <h1 class="bg-cnt-home-h1">rizna</h1>
+      <h2 class="bg-cnt-home-h2">Frontend developer & Digital Explorer</h2>
+      <p class="bg-cnt-home-para">Welcome to my digital base camp! I'm a passionate developer who</br> loves exploring new technologies and 
+        creating innovative solutions .</br>From crafting beautiful user interfaces to building robust backend </br>systems ,I turn ideas ito reality with clean code and creative thinking.
+      </p>
+      <button class="bg-cnt-home-btn">Explore My Work</button>
+    </div> -->
+
+    <section>
+      <div class="bg-cnt-home"  id="section-home">
+        
+      <h1 class="bg-cnt-home-h1">rizna</h1>
+      <h2 class="bg-cnt-home-h2">Frontend developer & Digital Explorer</h2>
+      <p class="bg-cnt-home-para">Welcome to my digital base camp! I'm a passionate developer who</br> loves exploring new technologies and 
+        creating innovative solutions .</br>From crafting beautiful user interfaces to building robust backend </br>systems ,I turn ideas ito reality with clean code and creative thinking.
+      </p>
+      <button class="bg-cnt-home-btn">Explore My Work</button>
+    </div>
+    </section>
+
+<div>
+    <section id="section-about"  class="bg-cnt-home">
+      
+          <h2 class="bg-cnt-home-h2">About me</h2>
+        <div class="cnt-profile">
+           
+          <h1>rizna</h1>
+          <h3>skills</h3>
+          <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>GIT/GIThub</li>
+          </ul>
+        
+        </div>
+      
+    </section>
+</div>
+
+    <section id="section-projects" >
+      <div class="bg-cnt-projects ">
+        <h1 class="pro-h1">The Lab Of Creations</h1>
+       <p>Welcome to my creative laboratories.!heres where ideas come into life through code,design and innovation.
+        Each challenge represents a unique challenge and opportunity.
+       </p>
+       
+     <div class="displayy">
+       <div class="cnt-1">
+          <p class="para2">
+            A full stack e-commerce platform that revolutionized online shopping with real time inventory management,AI-powered recommendations ,and seamless payment
+            processing.Built with React,Node.js and MongoDB
+          </p>
+          <button class="butn" style="background-image:linear-gradient(to right, #8575fa, #7135c4);">
+            view project
+          </button>
+       </div>
+
+       <div class="cnt-1">
+          <p class="para2">
+            A collaborative task management application designed for modern teams.Features include real-time collaboration,file sharing ,deadline tracking ,and intelligent project analytics .Built with Vue.js and Express.js.
+          </p>
+          <button class="butn" style="background-image:linear-gradient(to right, #8575fa, #7135c4);">
+            view project
+          </button>
+       </div>
+
+       <div class="cnt-1">
+          <p class="para2">
+            An intuitive weather application that provides detailed forecasts,interactive maps and weather alerts.Features like beautiful data visualizations and location -based recommendations.
+          </p>
+          <button class="butn" style="background-image:linear-gradient(to right, #8575fa, #7135c4);">
+            view project
+          </button>
+       </div>
+       </div>
+       </div>
+    </section>
+  </body>
+</html>
